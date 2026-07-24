@@ -26,7 +26,7 @@ This project is an interactive Financial Sales Dashboard built in Microsoft Powe
 - Discount Distribution
 
 ## Dashboard Preview
-![Financial Sales Dashboard](dashboard.png)
+![Financial Sales Dashboard](Dashboard.png)
 
 ## Skills Demonstrated
 - Data Cleaning
