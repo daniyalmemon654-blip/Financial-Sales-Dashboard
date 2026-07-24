@@ -26,4 +26,20 @@ This project is an interactive Financial Sales Dashboard built in Microsoft Powe
 - Discount Distribution
 
 ## Dashboard Preview
-(Add dashboard screenshot here)
+![Financial Sales Dashboard](dashboard.png)
+
+## Skills Demonstrated
+- Data Cleaning
+- Data Modeling
+- DAX Measures
+- KPI Design
+- Interactive Dashboard Development
+- Business Intelligence
+- Data Visualization
+
+- ## Key Insights
+- Total Sales: 118.73M
+- Total Profit: 16.89M
+- Profit Margin: 14.2%
+- Best Performing Country: United States
+- Best Selling Product: Paseo
